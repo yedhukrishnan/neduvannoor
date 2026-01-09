@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Infrastructure of Neduvannoor - Road network, railway connections, postal services, and transport connectivity.">
+    <title>Infrastructure | Neduvannoor</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kerala-green': '#1a3d2e',
+                        'kerala-green-light': '#2d5a3d',
+                        'kasavu-gold': '#d4af37',
+                        'kasavu-gold-light': '#f4d03f',
+                        'temple-red': '#b22222',
+                        'backwater-blue': '#4682b4',
+                        'palm-green': '#228b22',
+                        'dark-bg': '#0f1a14',
+                        'dark-card': '#162520',
+                        'dark-border': '#2d4a3d',
+                    },
+                    fontFamily: {
+                        'malayalam': ['Noto Sans Malayalam', 'sans-serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-dark-bg text-gray-100 font-sans">
+    <div class="kerala-border"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar"
+        class="fixed top-0 left-0 right-0 z-50 bg-dark-bg bg-opacity-80 backdrop-blur-lg border-b border-dark-border transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center space-x-3">
+                    <span class="text-2xl">🪔</span>
+                    <span class="font-malayalam font-bold text-kasavu-gold text-lg">നെടുവന്നൂർ</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">About</a>
+                    <a href="administration.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Administration</a>
+                    <a href="demographics.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Demographics</a>
+                    <a href="economy.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Economy</a>
+                    <a href="infrastructure.html" class="nav-link text-kasavu-gold font-medium">Infrastructure</a>
+                    <a href="community.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Community</a>
+                    <a href="tourism.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Tourism</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-dark-card transition-colors"
+                    aria-label="Toggle menu">
+                    <div class="w-6 h-5 flex flex-col justify-between">
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-transform duration-300"></span>
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-opacity duration-300"></span>
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-transform duration-300"></span>
+                    </div>
+                </button>
+            </div>
+            <div id="mobile-menu" class="mobile-menu md:hidden pb-4">
+                <div class="flex flex-col space-y-3 pt-4 border-t border-dark-border">
+                    <a href="index.html" class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">About</a>
+                    <a href="administration.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Administration</a>
+                    <a href="demographics.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Demographics</a>
+                    <a href="economy.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Economy</a>
+                    <a href="infrastructure.html" class="text-kasavu-gold font-medium px-2 py-2">Infrastructure</a>
+                    <a href="community.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Community</a>
+                    <a href="tourism.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Tourism</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-24 pb-12 bg-gradient-to-b from-kerala-green to-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="text-sm mb-6">
+                <a href="index.html" class="text-gray-400 hover:text-kasavu-gold">Home</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="text-kasavu-gold">Infrastructure</span>
+            </nav>
+            <h1 class="font-malayalam text-4xl md:text-5xl font-bold text-white mb-4">
+                അടിസ്ഥാന സൗകര്യങ്ങൾ
+            </h1>
+            <p class="text-kasavu-gold text-xl mb-4">Infrastructure & Connectivity</p>
+            <p class="text-gray-300 max-w-3xl">
+                Excellent road, rail, and air connectivity makes Neduvannoor one of the most accessible villages in
+                Kerala.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-16 bg-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Road Network -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🛣️</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Road Network</h2>
+                            <p class="text-gray-400">Primary Road Infrastructure</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8 mb-8">
+                        <div class="space-y-4">
+                            <div class="bg-dark-card rounded-xl p-6 border border-kasavu-gold/30">
+                                <h4 class="text-kasavu-gold font-semibold mb-3">🚗 Chowara-Airport Road</h4>
+                                <p class="text-gray-300 text-sm">The primary spine of the village, connecting directly
+                                    to CIAL airport to the east and Chowara town to the west. Well-maintained arterial
+                                    road.</p>
+                            </div>
+
+                            <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                                <h4 class="text-white font-semibold mb-3">🏠 Neduvannoor Thettali Road</h4>
+                                <p class="text-gray-400 text-sm">Significant internal road providing access to
+                                    residential interiors and religious centers including Masjid Ur Rahma.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                            <h4 class="text-white font-semibold mb-4">🚌 Bus Services</h4>
+                            <div class="space-y-4">
+                                <div class="flex justify-between items-center pb-3 border-b border-dark-border">
+                                    <span class="text-gray-400">Route:</span>
+                                    <span class="text-white font-semibold">Aluva ↔ Neduvannoor</span>
+                                </div>
+                                <div class="flex justify-between items-center pb-3 border-b border-dark-border">
+                                    <span class="text-gray-400">Travel Time:</span>
+                                    <span class="text-kasavu-gold font-semibold">~28 minutes</span>
+                                </div>
+                                <div class="flex justify-between items-center pb-3 border-b border-dark-border">
+                                    <span class="text-gray-400">Operators:</span>
+                                    <span class="text-white">Private & KSRTC</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-gray-400">Frequency:</span>
+                                    <span class="text-green-400">Frequent services</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-gradient-to-r from-kerala-green/30 to-backwater-blue/20 rounded-xl p-6 border border-kerala-green-light/30">
+                        <h4 class="text-kasavu-gold font-semibold mb-3">🚕 Ride-Hailing Services</h4>
+                        <p class="text-gray-300">
+                            <span class="text-white font-semibold">Uber and Ola are "always available"</span> - a
+                            crucial feature for an airport-adjacent locality. This ensures convenient last-mile
+                            connectivity at any hour.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Railway Infrastructure -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🚂</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Railway Infrastructure</h2>
+                            <p class="text-gray-400">Rail Connectivity</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-6 mb-8">
+                        <div class="stat-card">
+                            <div class="text-3xl mb-3">🚉</div>
+                            <p class="text-gray-400 text-sm uppercase mb-2">Railway Gate</p>
+                            <p class="text-white font-semibold">Neduvannoor Railway Gate</p>
+                            <p class="text-gray-500 text-sm mt-2">Level crossing in the village</p>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="text-3xl mb-3">🚃</div>
+                            <p class="text-gray-400 text-sm uppercase mb-2">Nearest Station</p>
+                            <p class="text-white font-semibold">Chowwara (CWAR)</p>
+                            <p class="text-gray-500 text-sm mt-2">Shoranur-Ernakulam line</p>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="text-3xl mb-3">🎯</div>
+                            <p class="text-gray-400 text-sm uppercase mb-2">Distance</p>
+                            <p class="stat-number">~2 km</p>
+                            <p class="text-gray-500 text-sm mt-2">To Chowwara station</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                        <h4 class="text-kasavu-gold font-semibold mb-3">🛤️ Rail Line Details</h4>
+                        <p class="text-gray-300 mb-4">
+                            Chowwara Railway Station is located on the <span
+                                class="text-white font-semibold">Shoranur-Ernakulam railway section</span>, providing
+                            connectivity to major destinations across Kerala and beyond.
+                        </p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-3 py-1 bg-dark-bg rounded-full text-sm text-gray-300">→ Ernakulam
+                                Junction</span>
+                            <span class="px-3 py-1 bg-dark-bg rounded-full text-sm text-gray-300">→ Thrissur</span>
+                            <span class="px-3 py-1 bg-dark-bg rounded-full text-sm text-gray-300">→ Shoranur
+                                Junction</span>
+                            <span class="px-3 py-1 bg-dark-bg rounded-full text-sm text-gray-300">→ Palakkad</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Air Connectivity -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">✈️</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Air Connectivity</h2>
+                            <p class="text-gray-400">Cochin International Airport (CIAL)</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div
+                            class="bg-gradient-to-br from-backwater-blue/20 to-dark-card rounded-xl p-6 border border-backwater-blue/30">
+                            <h4 class="text-white font-semibold mb-4">🌍 International Connectivity</h4>
+                            <p class="text-gray-300 mb-4">
+                                CIAL is India's first greenfield airport built under public-private partnership and the
+                                largest airport in Kerala.
+                            </p>
+                            <ul class="space-y-2 text-gray-400 text-sm">
+                                <li>• Flights to Middle East, Southeast Asia, Europe</li>
+                                <li>• Major domestic airline hubs</li>
+                                <li>• Cargo and logistics operations</li>
+                                <li>• World's first fully solar-powered airport</li>
+                            </ul>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="stat-card">
+                                <p class="text-gray-400 text-sm uppercase mb-2">Distance to Terminal</p>
+                                <p class="stat-number">2-4 km</p>
+                            </div>
+                            <div class="stat-card">
+                                <p class="text-gray-400 text-sm uppercase mb-2">Drive Time</p>
+                                <p class="stat-number">~5 min</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Postal Services -->
+            <section class="scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">📮</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Postal Services</h2>
+                            <p class="text-gray-400">India Post Network</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div
+                            class="bg-gradient-to-br from-temple-red/20 to-dark-card rounded-xl p-6 border border-temple-red/30 text-center">
+                            <p class="text-gray-400 text-sm uppercase mb-2">PIN Code</p>
+                            <p class="text-5xl font-bold text-kasavu-gold mb-2">683571</p>
+                            <p class="text-white">Chowara P.O.</p>
+                        </div>
+
+                        <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                            <h4 class="text-white font-semibold mb-3">📬 Post Office</h4>
+                            <p class="text-gray-400 text-sm mb-4">Serves the Neduvannoor area with standard India Post
+                                services:</p>
+                            <ul class="space-y-2 text-gray-400 text-sm">
+                                <li>• Letter & parcel delivery</li>
+                                <li>• Speed Post services</li>
+                                <li>• Money orders</li>
+                                <li>• Savings schemes</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                            <h4 class="text-white font-semibold mb-3">🏤 Administrative</h4>
+                            <div class="space-y-3 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">Division:</span>
+                                    <span class="text-white">Aluva</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">Region:</span>
+                                    <span class="text-white">Kochi</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">Circle:</span>
+                                    <span class="text-white">Kerala</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-kerala-green py-12 relative">
+        <div class="kerala-border-horizontal absolute top-0 left-0 right-0"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                    <span class="text-2xl">🪔</span>
+                    <span class="font-malayalam font-bold text-kasavu-gold">നെടുവന്നൂർ</span>
+                </div>
+                <p class="text-gray-400 text-sm">© 2026 Neduvannoor Village</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top"
+        class="fixed bottom-6 right-6 w-12 h-12 bg-kasavu-gold text-kerala-green rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-kasavu-gold-light z-50"
+        aria-label="Back to top">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

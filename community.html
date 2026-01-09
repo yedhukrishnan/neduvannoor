@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Community of Neduvannoor - Schools, hospitals, religious institutions, and social infrastructure.">
+    <title>Community | Neduvannoor</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kerala-green': '#1a3d2e',
+                        'kerala-green-light': '#2d5a3d',
+                        'kasavu-gold': '#d4af37',
+                        'kasavu-gold-light': '#f4d03f',
+                        'temple-red': '#b22222',
+                        'backwater-blue': '#4682b4',
+                        'palm-green': '#228b22',
+                        'dark-bg': '#0f1a14',
+                        'dark-card': '#162520',
+                        'dark-border': '#2d4a3d',
+                    },
+                    fontFamily: {
+                        'malayalam': ['Noto Sans Malayalam', 'sans-serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-dark-bg text-gray-100 font-sans">
+    <div class="kerala-border"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar"
+        class="fixed top-0 left-0 right-0 z-50 bg-dark-bg bg-opacity-80 backdrop-blur-lg border-b border-dark-border transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center space-x-3">
+                    <span class="text-2xl">🪔</span>
+                    <span class="font-malayalam font-bold text-kasavu-gold text-lg">നെടുവന്നൂർ</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">About</a>
+                    <a href="administration.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Administration</a>
+                    <a href="demographics.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Demographics</a>
+                    <a href="economy.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Economy</a>
+                    <a href="infrastructure.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Infrastructure</a>
+                    <a href="community.html" class="nav-link text-kasavu-gold font-medium">Community</a>
+                    <a href="tourism.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Tourism</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-dark-card transition-colors"
+                    aria-label="Toggle menu">
+                    <div class="w-6 h-5 flex flex-col justify-between">
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-transform duration-300"></span>
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-opacity duration-300"></span>
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-transform duration-300"></span>
+                    </div>
+                </button>
+            </div>
+            <div id="mobile-menu" class="mobile-menu md:hidden pb-4">
+                <div class="flex flex-col space-y-3 pt-4 border-t border-dark-border">
+                    <a href="index.html" class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">About</a>
+                    <a href="administration.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Administration</a>
+                    <a href="demographics.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Demographics</a>
+                    <a href="economy.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Economy</a>
+                    <a href="infrastructure.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Infrastructure</a>
+                    <a href="community.html" class="text-kasavu-gold font-medium px-2 py-2">Community</a>
+                    <a href="tourism.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Tourism</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-24 pb-12 bg-gradient-to-b from-kerala-green to-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="text-sm mb-6">
+                <a href="index.html" class="text-gray-400 hover:text-kasavu-gold">Home</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="text-kasavu-gold">Community</span>
+            </nav>
+            <h1 class="font-malayalam text-4xl md:text-5xl font-bold text-white mb-4">
+                സാമൂഹിക സൗകര്യങ്ങൾ
+            </h1>
+            <p class="text-kasavu-gold text-xl mb-4">Community & Social Infrastructure</p>
+            <p class="text-gray-300 max-w-3xl">
+                Education, healthcare, and religious institutions that form the backbone of our vibrant community.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-16 bg-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Educational Institutions -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🏫</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Educational Institutions</h2>
+                            <p class="text-gray-400">Schools & Learning Centers</p>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-300 mb-8">
+                        With a <span class="text-kasavu-gold font-semibold">99.63% literacy rate</span>, Neduvannoor
+                        takes education seriously. The village and surrounding areas host quality educational
+                        institutions.
+                    </p>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                        <div class="bg-dark-card rounded-xl p-6 border border-dark-border card-hover">
+                            <div class="flex items-center mb-4">
+                                <div
+                                    class="w-12 h-12 bg-gradient-to-br from-kerala-green to-palm-green rounded-lg flex items-center justify-center text-xl mr-3">
+                                    🏫</div>
+                                <div>
+                                    <h4 class="text-white font-semibold">Government LPS</h4>
+                                    <p class="text-gray-400 text-sm">Neduvannoor</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-400 text-sm">Lower Primary School providing foundational education to
+                                local children.</p>
+                        </div>
+
+                        <div class="bg-dark-card rounded-xl p-6 border border-dark-border card-hover">
+                            <div class="flex items-center mb-4">
+                                <div
+                                    class="w-12 h-12 bg-gradient-to-br from-backwater-blue to-kerala-green rounded-lg flex items-center justify-center text-xl mr-3">
+                                    📚</div>
+                                <div>
+                                    <h4 class="text-white font-semibold">Private Schools</h4>
+                                    <p class="text-gray-400 text-sm">Nedumbassery Area</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-400 text-sm">Multiple CBSE and State-syllabus schools available within
+                                short distances.</p>
+                        </div>
+
+                        <div class="bg-dark-card rounded-xl p-6 border border-dark-border card-hover">
+                            <div class="flex items-center mb-4">
+                                <div
+                                    class="w-12 h-12 bg-gradient-to-br from-kasavu-gold to-kasavu-gold-light rounded-lg flex items-center justify-center text-xl mr-3">
+                                    👶</div>
+                                <div>
+                                    <h4 class="text-white font-semibold">Anganwadis</h4>
+                                    <p class="text-gray-400 text-sm">Wards 16, 18</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-400 text-sm">Early childhood care centers - Anganwadi No. 87 & 89 serve
+                                the village.</p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-gradient-to-r from-kerala-green/30 to-dark-card rounded-xl p-6 border border-kerala-green-light/30">
+                        <p class="text-gray-300 text-sm">
+                            <span class="text-kasavu-gold font-semibold">📖 Education Impact:</span> The high literacy
+                            drives local demand for quality education and supports migration to white-collar professions
+                            and overseas employment opportunities.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Healthcare -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🏥</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Healthcare Network</h2>
+                            <p class="text-gray-400">Medical Facilities</p>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-300 mb-8">
+                        Residents have access to <span class="text-kasavu-gold font-semibold">world-class medical
+                            facilities</span> within a short driving radius, benefiting from Kochi's medical tourism
+                        corridor.
+                    </p>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div
+                            class="bg-gradient-to-br from-temple-red/20 to-dark-card rounded-xl p-6 border border-temple-red/30">
+                            <div class="flex items-center mb-4">
+                                <div class="text-3xl mr-3">🏨</div>
+                                <div>
+                                    <h4 class="text-white font-semibold">Rajagiri Hospital</h4>
+                                    <p class="text-gray-400 text-sm">~5 km from village</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-400 text-sm">Premier multi-specialty quaternary care facility with
+                                advanced medical services and international standards.</p>
+                        </div>
+
+                        <div
+                            class="bg-gradient-to-br from-backwater-blue/20 to-dark-card rounded-xl p-6 border border-backwater-blue/30">
+                            <div class="flex items-center mb-4">
+                                <div class="text-3xl mr-3">🏥</div>
+                                <div>
+                                    <h4 class="text-white font-semibold">Aster Medcity</h4>
+                                    <p class="text-gray-400 text-sm">~14 km from village</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-400 text-sm">Leading hospital with comprehensive healthcare services,
+                                part of the Aster DM Healthcare group.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="bg-dark-card rounded-xl p-5 border border-dark-border text-center">
+                            <div class="text-2xl mb-2">🌿</div>
+                            <h4 class="text-white font-semibold text-sm">Ayurveda Hospitals</h4>
+                            <p class="text-gray-400 text-xs mt-1">Traditional medicine centers</p>
+                        </div>
+
+                        <div class="bg-dark-card rounded-xl p-5 border border-dark-border text-center">
+                            <div class="text-2xl mb-2">🩺</div>
+                            <h4 class="text-white font-semibold text-sm">Primary Health Center</h4>
+                            <p class="text-gray-400 text-xs mt-1">Panchayat-managed PHC</p>
+                        </div>
+
+                        <div class="bg-dark-card rounded-xl p-5 border border-dark-border text-center">
+                            <div class="text-2xl mb-2">💊</div>
+                            <h4 class="text-white font-semibold text-sm">Pharmacies</h4>
+                            <p class="text-gray-400 text-xs mt-1">Medical stores nearby</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Religious Institutions -->
+            <section class="scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🙏</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Religious Institutions</h2>
+                            <p class="text-gray-400">Spiritual & Community Centers</p>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-300 mb-8">
+                        Religion forms a core part of social life in Neduvannoor. These institutions serve as both
+                        spiritual and community gathering points, reflecting the pluralistic harmony of the village.
+                    </p>
+
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <!-- Mosques -->
+                        <div
+                            class="bg-gradient-to-br from-green-600/20 to-dark-card rounded-xl p-6 border border-green-500/30">
+                            <div class="text-center mb-4">
+                                <div class="text-4xl mb-2">☪️</div>
+                                <h4 class="text-white font-semibold">Mosques</h4>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="bg-dark-bg/50 rounded-lg p-3">
+                                    <h5 class="text-green-400 font-semibold text-sm">Masjid Ur Rahma</h5>
+                                    <p class="text-gray-400 text-xs">Neduvannoor Thettali Road, Chowara - Key landmark
+                                        for Muslim community</p>
+                                </div>
+                                <div class="bg-dark-bg/50 rounded-lg p-3">
+                                    <h5 class="text-white font-medium text-sm">Nearby Mosques</h5>
+                                    <p class="text-gray-400 text-xs">Al Huda Juma Masjid (Chetikkodu), Parambayam Juma
+                                        Masjid</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Churches -->
+                        <div
+                            class="bg-gradient-to-br from-blue-600/20 to-dark-card rounded-xl p-6 border border-blue-500/30">
+                            <div class="text-center mb-4">
+                                <div class="text-4xl mb-2">✝️</div>
+                                <h4 class="text-white font-semibold">Churches</h4>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="bg-dark-bg/50 rounded-lg p-3">
+                                    <h5 class="text-blue-400 font-semibold text-sm">St. George Chapel</h5>
+                                    <p class="text-gray-400 text-xs">Neduvannoor North (Ward 16) - Stage building used
+                                        for community events & polling</p>
+                                </div>
+                                <div class="bg-dark-bg/50 rounded-lg p-3">
+                                    <h5 class="text-white font-medium text-sm">Other Churches</h5>
+                                    <p class="text-gray-400 text-xs">Various churches in surrounding Chengamanad area
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Temples -->
+                        <div
+                            class="bg-gradient-to-br from-orange-600/20 to-dark-card rounded-xl p-6 border border-orange-500/30">
+                            <div class="text-center mb-4">
+                                <div class="text-4xl mb-2">🕉️</div>
+                                <h4 class="text-white font-semibold">Temples</h4>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="bg-dark-bg/50 rounded-lg p-3">
+                                    <h5 class="text-orange-400 font-semibold text-sm">Chengamanad Temples</h5>
+                                    <p class="text-gray-400 text-xs">Mahadeva Temple and other traditional temples in
+                                        the Panchayat area</p>
+                                </div>
+                                <div class="bg-dark-bg/50 rounded-lg p-3">
+                                    <h5 class="text-white font-medium text-sm">Govindhapuram</h5>
+                                    <p class="text-gray-400 text-xs">Ward name indicating strong Hindu cultural roots in
+                                        the region</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 p-4 bg-dark-card rounded-lg border-l-4 border-kasavu-gold">
+                        <p class="text-gray-300 text-sm">
+                            <span class="text-kasavu-gold font-semibold">🤝 Community Integration:</span> Religious
+                            buildings in Neduvannoor serve dual purposes - spiritual centers for their communities and
+                            civic spaces during elections, highlighting the secular integration that defines Kerala's
+                            social fabric.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-kerala-green py-12 relative">
+        <div class="kerala-border-horizontal absolute top-0 left-0 right-0"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                    <span class="text-2xl">🪔</span>
+                    <span class="font-malayalam font-bold text-kasavu-gold">നെടുവന്നൂർ</span>
+                </div>
+                <p class="text-gray-400 text-sm">© 2026 Neduvannoor Village</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top"
+        class="fixed bottom-6 right-6 w-12 h-12 bg-kasavu-gold text-kerala-green rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-kasavu-gold-light z-50"
+        aria-label="Back to top">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

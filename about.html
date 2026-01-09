@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn about Neduvannoor's geography - located on the banks of Periyar River near Cochin International Airport in Kerala, India.">
+    <title>About & Geography | Neduvannoor</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kerala-green': '#1a3d2e',
+                        'kerala-green-light': '#2d5a3d',
+                        'kasavu-gold': '#d4af37',
+                        'kasavu-gold-light': '#f4d03f',
+                        'temple-red': '#b22222',
+                        'backwater-blue': '#4682b4',
+                        'palm-green': '#228b22',
+                        'dark-bg': '#0f1a14',
+                        'dark-card': '#162520',
+                        'dark-border': '#2d4a3d',
+                    },
+                    fontFamily: {
+                        'malayalam': ['Noto Sans Malayalam', 'sans-serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-dark-bg text-gray-100 font-sans">
+    <div class="kerala-border"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar"
+        class="fixed top-0 left-0 right-0 z-50 bg-dark-bg bg-opacity-80 backdrop-blur-lg border-b border-dark-border transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center space-x-3">
+                    <span class="text-2xl">🪔</span>
+                    <span class="font-malayalam font-bold text-kasavu-gold text-lg">നെടുവന്നൂർ</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-kasavu-gold font-medium">About</a>
+                    <a href="administration.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Administration</a>
+                    <a href="demographics.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Demographics</a>
+                    <a href="economy.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Economy</a>
+                    <a href="infrastructure.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Infrastructure</a>
+                    <a href="community.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Community</a>
+                    <a href="tourism.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Tourism</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-dark-card transition-colors"
+                    aria-label="Toggle menu" aria-expanded="false">
+                    <div class="w-6 h-5 flex flex-col justify-between">
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-transform duration-300"></span>
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-opacity duration-300"></span>
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-transform duration-300"></span>
+                    </div>
+                </button>
+            </div>
+            <div id="mobile-menu" class="mobile-menu md:hidden pb-4">
+                <div class="flex flex-col space-y-3 pt-4 border-t border-dark-border">
+                    <a href="index.html" class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Home</a>
+                    <a href="about.html" class="text-kasavu-gold font-medium px-2 py-2">About</a>
+                    <a href="administration.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Administration</a>
+                    <a href="demographics.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Demographics</a>
+                    <a href="economy.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Economy</a>
+                    <a href="infrastructure.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Infrastructure</a>
+                    <a href="community.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Community</a>
+                    <a href="tourism.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Tourism</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-24 pb-12 bg-gradient-to-b from-kerala-green to-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="text-sm mb-6">
+                <a href="index.html" class="text-gray-400 hover:text-kasavu-gold">Home</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="text-kasavu-gold">About</span>
+            </nav>
+            <h1 class="font-malayalam text-4xl md:text-5xl font-bold text-white mb-4">
+                ഭൂമിശാസ്ത്രം & പരിസ്ഥിതി
+            </h1>
+            <p class="text-kasavu-gold text-xl mb-4">Geography & Environment</p>
+            <p class="text-gray-300 max-w-3xl">
+                Discover the unique geographic position of Neduvannoor - a village blessed with the life-giving Periyar
+                River and the modern connectivity of an international airport.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-16 bg-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Coordinates Section -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🌐</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Coordinate Geography</h2>
+                            <p class="text-gray-400">Location & Position</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="space-y-4">
+                            <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                                <h3 class="text-kasavu-gold font-semibold mb-3">Precise Coordinates</h3>
+                                <p class="text-3xl font-bold text-white mb-2">10.138992°N</p>
+                                <p class="text-3xl font-bold text-white">76.380076°E</p>
+                            </div>
+
+                            <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                                <h3 class="text-kasavu-gold font-semibold mb-3">Geographic Zone</h3>
+                                <p class="text-white">Central Midlands of Kerala</p>
+                                <p class="text-gray-400 text-sm mt-2">Characterized by tropical monsoon climate and
+                                    dense vegetation</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                            <h3 class="text-kasavu-gold font-semibold mb-3">Primary Access</h3>
+                            <p class="text-white font-semibold mb-2">Chowara-Airport Road</p>
+                            <p class="text-gray-400 text-sm">A vital transport artery that links the hinterlands of
+                                Aluva Taluk to the international transit hub. The settlement is physically contiguous
+                                with:</p>
+                            <ul class="mt-4 space-y-2">
+                                <li class="flex items-center text-gray-300">
+                                    <span class="text-kasavu-gold mr-2">→</span>
+                                    Chowara (West)
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <span class="text-kasavu-gold mr-2">→</span>
+                                    Airport Zone (East)
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Periyar River Section -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🌊</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">The Periyar River System</h2>
+                            <p class="text-gray-400">Kerala's Lifeline</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="md:col-span-2 space-y-6">
+                            <p class="text-gray-300 text-lg leading-relaxed">
+                                A defining environmental feature of Neduvannoor is its location <span
+                                    class="text-kasavu-gold font-semibold">on the banks of the Periyar River</span> -
+                                the longest river in Kerala. The Periyar serves as the lifeline for Ernakulam district,
+                                providing drinking water and supporting the local ecology.
+                            </p>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div class="bg-dark-card rounded-xl p-5 border border-dark-border">
+                                    <h4 class="text-kasavu-gold font-semibold mb-2">🏡 Riparian Landscape</h4>
+                                    <p class="text-gray-400 text-sm">Properties feature "breathtaking views" of the
+                                        river and "lush greenery" - a significant aesthetic and economic asset.</p>
+                                </div>
+                                <div class="bg-dark-card rounded-xl p-5 border border-dark-border">
+                                    <h4 class="text-kasavu-gold font-semibold mb-2">🌿 Environmental Context</h4>
+                                    <p class="text-gray-400 text-sm">As a riparian settlement, Neduvannoor acts as a
+                                        floodplain transition zone with direct interaction with the river's hydrological
+                                        cycles.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-gradient-to-br from-backwater-blue/20 to-kerala-green/20 rounded-xl p-6 border border-backwater-blue/30 flex flex-col justify-center">
+                            <div class="text-center">
+                                <div class="text-5xl mb-4">🛶</div>
+                                <h4 class="text-white font-semibold mb-2">Periyar River</h4>
+                                <p class="stat-number">244 km</p>
+                                <p class="text-gray-400 text-sm">Longest river in Kerala</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Airport Proximity Section -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">✈️</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Airport Satellite Context</h2>
+                            <p class="text-gray-400">Cochin International Airport (CIAL)</p>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-300 text-lg mb-8">
+                        The geographic identity of Neduvannoor is inextricably linked to the Cochin International
+                        Airport (CIAL). The village effectively functions as an <span
+                            class="text-kasavu-gold font-semibold">"Airport Village"</span> - a proximate satellite
+                        settlement.
+                    </p>
+
+                    <div class="grid md:grid-cols-4 gap-6">
+                        <div class="stat-card">
+                            <p class="text-gray-400 text-sm uppercase mb-2">Minimum Distance</p>
+                            <p class="stat-number">200m</p>
+                            <p class="text-gray-500 text-sm">Some residential clusters</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="text-gray-400 text-sm uppercase mb-2">General Distance</p>
+                            <p class="stat-number">2-4 km</p>
+                            <p class="text-gray-500 text-sm">Driving distance</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="text-gray-400 text-sm uppercase mb-2">Drive Time</p>
+                            <p class="stat-number">~2 min</p>
+                            <p class="text-gray-500 text-sm">To airport terminal</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="text-gray-400 text-sm uppercase mb-2">Walk Time</p>
+                            <p class="stat-number">~10 min</p>
+                            <p class="text-gray-500 text-sm">To airport area</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 bg-dark-card rounded-xl p-6 border border-kasavu-gold/30">
+                        <h4 class="text-kasavu-gold font-semibold mb-3">📍 Strategic Implication</h4>
+                        <p class="text-gray-300">
+                            This extreme proximity places Neduvannoor within the immediate economic catchment area of
+                            the airport. It classifies the village as a <span
+                                class="text-white font-semibold">high-value zone</span> for logistics, transit
+                            hospitality, and residential demands generated by airport employees.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Land Use Section -->
+            <section class="scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🌴</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Land Use & Topography</h2>
+                            <p class="text-gray-400">Coastal Midlands Terrain</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="text-xl font-semibold text-white mb-4">Terrain Characteristics</h3>
+                            <p class="text-gray-300 mb-4">
+                                The topography of Neduvannoor is consistent with the coastal midlands of Kerala:
+                            </p>
+                            <ul class="space-y-3">
+                                <li class="flex items-start">
+                                    <span class="text-kasavu-gold mr-3 mt-1">✓</span>
+                                    <span class="text-gray-300">Generally flat terrain with slight undulations</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-kasavu-gold mr-3 mt-1">✓</span>
+                                    <span class="text-gray-300">Interspersed with coconut groves and homestead
+                                        farming</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-kasavu-gold mr-3 mt-1">✓</span>
+                                    <span class="text-gray-300">Located among "lush greenery" and "surrounded by palm
+                                        trees"</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-kasavu-gold mr-3 mt-1">✓</span>
+                                    <span class="text-gray-300">Significant green cover retained despite
+                                        urbanization</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold text-white mb-4">Settlement Pattern</h3>
+                            <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                                <p class="text-gray-300 mb-4">
+                                    The settlement pattern is <span
+                                        class="text-kasavu-gold font-semibold">dispersed</span> - typical of Kerala's
+                                    "rurban" continuum:
+                                </p>
+                                <ul class="space-y-2 text-gray-400">
+                                    <li>• Linear development along roads</li>
+                                    <li>• Clusters near junctions</li>
+                                    <li>• Blurred boundaries with neighboring villages</li>
+                                    <li>• Continuous habitation pattern</li>
+                                </ul>
+
+                                <div class="mt-6 p-4 bg-kerala-green/30 rounded-lg border border-kerala-green-light/30">
+                                    <p class="text-sm text-gray-300">
+                                        <span class="text-kasavu-gold font-semibold">Rurban:</span> A term describing
+                                        areas that exhibit characteristics of both rural and urban settings -
+                                        quintessentially Kerala.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-kerala-green py-12 relative">
+        <div class="kerala-border-horizontal absolute top-0 left-0 right-0"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                    <span class="text-2xl">🪔</span>
+                    <span class="font-malayalam font-bold text-kasavu-gold">നെടുവന്നൂർ</span>
+                </div>
+                <p class="text-gray-400 text-sm">© 2026 Neduvannoor Village</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top"
+        class="fixed bottom-6 right-6 w-12 h-12 bg-kasavu-gold text-kerala-green rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-kasavu-gold-light z-50"
+        aria-label="Back to top">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

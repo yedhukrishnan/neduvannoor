@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Neduvannoor - A beautiful village in Ernakulam District, Kerala, India. Located near Cochin International Airport on the banks of Periyar River.">
+    <meta name="keywords" content="Neduvannoor, Kerala, Ernakulam, Aluva, Chengamanad, Cochin Airport, Periyar River">
+    <meta name="author" content="Neduvannoor Village">
+    <title>Neduvannoor | നെടുവന്നൂർ - A Village in Kerala, India</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kerala-green': '#1a3d2e',
+                        'kerala-green-light': '#2d5a3d',
+                        'kasavu-gold': '#d4af37',
+                        'kasavu-gold-light': '#f4d03f',
+                        'temple-red': '#b22222',
+                        'backwater-blue': '#4682b4',
+                        'palm-green': '#228b22',
+                        'dark-bg': '#0f1a14',
+                        'dark-card': '#162520',
+                        'dark-border': '#2d4a3d',
+                    },
+                    fontFamily: {
+                        'malayalam': ['Noto Sans Malayalam', 'sans-serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-dark-bg text-gray-100 font-sans">
+    <!-- Kerala Border Top -->
+    <div class="kerala-border"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar"
+        class="fixed top-0 left-0 right-0 z-50 bg-dark-bg bg-opacity-80 backdrop-blur-lg border-b border-dark-border transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-3">
+                    <span class="text-2xl">🪔</span>
+                    <span class="font-malayalam font-bold text-kasavu-gold text-lg">നെടുവന്നൂർ</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="nav-link text-kasavu-gold font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">About</a>
+                    <a href="administration.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Administration</a>
+                    <a href="demographics.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Demographics</a>
+                    <a href="economy.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Economy</a>
+                    <a href="infrastructure.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Infrastructure</a>
+                    <a href="community.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Community</a>
+                    <a href="tourism.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Tourism</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-dark-card transition-colors"
+                    aria-label="Toggle menu" aria-expanded="false">
+                    <div class="w-6 h-5 flex flex-col justify-between">
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-transform duration-300"></span>
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-opacity duration-300"></span>
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-transform duration-300"></span>
+                    </div>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu md:hidden pb-4">
+                <div class="flex flex-col space-y-3 pt-4 border-t border-dark-border">
+                    <a href="index.html" class="text-kasavu-gold font-medium px-2 py-2">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">About</a>
+                    <a href="administration.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Administration</a>
+                    <a href="demographics.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Demographics</a>
+                    <a href="economy.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Economy</a>
+                    <a href="infrastructure.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Infrastructure</a>
+                    <a href="community.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Community</a>
+                    <a href="tourism.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Tourism</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+        class="hero-gradient mural-pattern min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-dark-bg z-10"></div>
+
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 text-6xl opacity-20 animate-float">🌴</div>
+        <div class="absolute top-40 right-20 text-5xl opacity-20 animate-float" style="animation-delay: 2s;">🥥</div>
+        <div class="absolute bottom-40 left-20 text-4xl opacity-20 animate-float" style="animation-delay: 4s;">🛶</div>
+
+        <div class="relative z-20 text-center px-4 max-w-4xl mx-auto">
+            <!-- Malayalam Title -->
+            <h1 class="font-malayalam text-6xl md:text-8xl font-bold text-white mb-4 animate-fade-in-up"
+                style="text-shadow: 3px 3px 6px rgba(0,0,0,0.5);">
+                നെടുവന്നൂർ
+            </h1>
+
+            <!-- Decorative Line -->
+            <div
+                class="w-40 h-1 mx-auto mb-6 bg-gradient-to-r from-kasavu-gold via-temple-red to-kasavu-gold rounded-full animate-fade-in-up animate-delay-100">
+            </div>
+
+            <!-- English Name -->
+            <h2 class="text-3xl md:text-4xl font-semibold gradient-text mb-6 animate-fade-in-up animate-delay-200">
+                Neduvannoor
+            </h2>
+
+            <!-- Tagline -->
+            <p class="text-xl md:text-2xl text-gray-200 mb-8 font-light italic animate-fade-in-up animate-delay-300">
+                Where the Periyar River meets the sky
+            </p>
+
+            <!-- Location Info -->
+            <p class="text-lg text-gray-300 mb-10 animate-fade-in-up animate-delay-400">
+                A serene village in Aluva Taluk, Ernakulam District, Kerala
+            </p>
+
+            <!-- CTA Button -->
+            <a href="#overview"
+                class="inline-flex items-center px-8 py-4 bg-gradient-to-r from-kasavu-gold to-kasavu-gold-light text-kerala-green font-bold rounded-full text-lg hover:shadow-2xl hover:shadow-kasavu-gold/30 transition-all duration-300 transform hover:-translate-y-1 animate-fade-in-up animate-delay-500">
+                <span>Explore Our Village</span>
+                <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+            </a>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div
+            class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-20 text-kasavu-gold text-3xl animate-bounce">
+            ❋
+        </div>
+    </section>
+
+    <!-- Quick Facts Section -->
+    <section id="overview" class="py-20 bg-dark-bg relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <h2 class="font-malayalam text-4xl md:text-5xl font-bold text-white mb-4">
+                    ഒരു നോട്ടത്തിൽ
+                </h2>
+                <p class="text-kasavu-gold text-xl">At a Glance</p>
+            </div>
+
+            <!-- Quick Facts Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <!-- Location -->
+                <div class="stat-card scroll-animate">
+                    <div class="icon-box mx-auto mb-4">📍</div>
+                    <h3 class="text-gray-400 text-sm uppercase tracking-wide mb-2">Location</h3>
+                    <p class="text-white text-lg font-semibold">Ernakulam District</p>
+                    <p class="text-gray-400">Aluva Taluk, Kerala</p>
+                </div>
+
+                <!-- Coordinates -->
+                <div class="stat-card scroll-animate">
+                    <div class="icon-box mx-auto mb-4">🌐</div>
+                    <h3 class="text-gray-400 text-sm uppercase tracking-wide mb-2">Coordinates</h3>
+                    <p class="text-white text-lg font-semibold">10.14°N, 76.38°E</p>
+                    <p class="text-gray-400">Central Midlands</p>
+                </div>
+
+                <!-- PIN Code -->
+                <div class="stat-card scroll-animate">
+                    <div class="icon-box mx-auto mb-4">📮</div>
+                    <h3 class="text-gray-400 text-sm uppercase tracking-wide mb-2">PIN Code</h3>
+                    <p class="stat-number">683571</p>
+                    <p class="text-gray-400">Chowara P.O.</p>
+                </div>
+
+                <!-- Population -->
+                <div class="stat-card scroll-animate">
+                    <div class="icon-box mx-auto mb-4">👥</div>
+                    <h3 class="text-gray-400 text-sm uppercase tracking-wide mb-2">Population</h3>
+                    <p class="stat-number">~43,000</p>
+                    <p class="text-gray-400">Est. 2026</p>
+                </div>
+            </div>
+
+            <!-- Second Row of Quick Facts -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Literacy Rate -->
+                <div class="stat-card scroll-animate">
+                    <div class="icon-box mx-auto mb-4">📚</div>
+                    <h3 class="text-gray-400 text-sm uppercase tracking-wide mb-2">Literacy Rate</h3>
+                    <p class="stat-number">99.63%</p>
+                    <p class="text-gray-400">One of the highest in India</p>
+                </div>
+
+                <!-- Airport Proximity -->
+                <div class="stat-card scroll-animate">
+                    <div class="icon-box mx-auto mb-4">✈️</div>
+                    <h3 class="text-gray-400 text-sm uppercase tracking-wide mb-2">Airport Distance</h3>
+                    <p class="stat-number">2-4 km</p>
+                    <p class="text-gray-400">Cochin International Airport</p>
+                </div>
+
+                <!-- River -->
+                <div class="stat-card scroll-animate">
+                    <div class="icon-box mx-auto mb-4">🌊</div>
+                    <h3 class="text-gray-400 text-sm uppercase tracking-wide mb-2">River Basin</h3>
+                    <p class="text-white text-lg font-semibold">Periyar River</p>
+                    <p class="text-gray-400">Kerala's longest river</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unique Features Section -->
+    <section class="py-20 bg-dark-card relative">
+        <div class="kerala-border-horizontal absolute top-0 left-0 right-0"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <h2 class="font-malayalam text-4xl md:text-5xl font-bold text-white mb-4">
+                    നമ്മുടെ പ്രത്യേകതകൾ
+                </h2>
+                <p class="text-kasavu-gold text-xl">What Makes Us Unique</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="space-y-8 scroll-animate">
+                    <div class="flex items-start space-x-4">
+                        <div
+                            class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-backwater-blue to-kerala-green rounded-lg flex items-center justify-center text-2xl">
+                            🌴
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white mb-2">River-Airport Lifestyle</h3>
+                            <p class="text-gray-400">A unique blend of serene Periyar riverfront living with the
+                                hyper-connectivity of being minutes from an international airport.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div
+                            class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-kerala-green to-palm-green rounded-lg flex items-center justify-center text-2xl">
+                            🏘️
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white mb-2">Rurban Development</h3>
+                            <p class="text-gray-400">Experience the best of both worlds - traditional Kerala village
+                                atmosphere with modern urban amenities and opportunities.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div
+                            class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-kasavu-gold to-kasavu-gold-light rounded-lg flex items-center justify-center text-2xl">
+                            🤝
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white mb-2">Pluralistic Harmony</h3>
+                            <p class="text-gray-400">Home to a beautiful mix of Hindu, Muslim, and Christian communities
+                                living in secular social cohesion.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div
+                            class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-temple-red to-kasavu-gold rounded-lg flex items-center justify-center text-2xl">
+                            📖
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white mb-2">Near-Universal Literacy</h3>
+                            <p class="text-gray-400">With 99.63% literacy rate, Neduvannoor represents Kerala's
+                                legendary educational achievement.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right - Map Card -->
+                <div class="glass rounded-3xl p-6 scroll-animate">
+                    <h3 class="text-xl font-semibold text-kasavu-gold mb-4 text-center">📍 Find Us on the Map</h3>
+                    <div class="rounded-2xl overflow-hidden">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15713.095657775068!2d76.37!3d10.14!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0806ed77f1c29d%3A0x498d61df80b3d15e!2sNeduvannoor%2C%20Kerala!5e0!3m2!1sen!2sin!4v1704816000000"
+                            width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" class="rounded-xl"
+                            title="Neduvannoor Location Map">
+                        </iframe>
+                    </div>
+                    <p class="text-center text-gray-400 mt-4 text-sm">
+                        Located on Chowara-Airport Road, near Cochin International Airport
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Pages Section -->
+    <section class="py-20 bg-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <h2 class="font-malayalam text-4xl md:text-5xl font-bold text-white mb-4">
+                    കൂടുതൽ അറിയുക
+                </h2>
+                <p class="text-kasavu-gold text-xl">Discover More</p>
+            </div>
+
+            <!-- Page Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- About -->
+                <a href="about.html" class="group glass card-hover rounded-2xl p-6 block scroll-animate">
+                    <div class="text-4xl mb-4">🌿</div>
+                    <h3 class="text-xl font-semibold text-white mb-2 group-hover:text-kasavu-gold transition-colors">
+                        Geography</h3>
+                    <p class="text-gray-400 text-sm mb-4">Explore our location on the banks of Periyar River and near
+                        the international airport.</p>
+                    <span class="text-kasavu-gold text-sm font-medium inline-flex items-center">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </a>
+
+                <!-- Administration -->
+                <a href="administration.html" class="group glass card-hover rounded-2xl p-6 block scroll-animate">
+                    <div class="text-4xl mb-4">🏛️</div>
+                    <h3 class="text-xl font-semibold text-white mb-2 group-hover:text-kasavu-gold transition-colors">
+                        Administration</h3>
+                    <p class="text-gray-400 text-sm mb-4">Learn about our Panchayat system, wards, and political
+                        representation.</p>
+                    <span class="text-kasavu-gold text-sm font-medium inline-flex items-center">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </a>
+
+                <!-- Demographics -->
+                <a href="demographics.html" class="group glass card-hover rounded-2xl p-6 block scroll-animate">
+                    <div class="text-4xl mb-4">👥</div>
+                    <h3 class="text-xl font-semibold text-white mb-2 group-hover:text-kasavu-gold transition-colors">
+                        Demographics</h3>
+                    <p class="text-gray-400 text-sm mb-4">Population statistics, literacy rates, and religious
+                        composition data.</p>
+                    <span class="text-kasavu-gold text-sm font-medium inline-flex items-center">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </a>
+
+                <!-- Economy -->
+                <a href="economy.html" class="group glass card-hover rounded-2xl p-6 block scroll-animate">
+                    <div class="text-4xl mb-4">💼</div>
+                    <h3 class="text-xl font-semibold text-white mb-2 group-hover:text-kasavu-gold transition-colors">
+                        Economy</h3>
+                    <p class="text-gray-400 text-sm mb-4">The airport economy, hospitality sector, and economic
+                        transformation.</p>
+                    <span class="text-kasavu-gold text-sm font-medium inline-flex items-center">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </a>
+
+                <!-- Infrastructure -->
+                <a href="infrastructure.html" class="group glass card-hover rounded-2xl p-6 block scroll-animate">
+                    <div class="text-4xl mb-4">🚌</div>
+                    <h3 class="text-xl font-semibold text-white mb-2 group-hover:text-kasavu-gold transition-colors">
+                        Infrastructure</h3>
+                    <p class="text-gray-400 text-sm mb-4">Road network, railway connections, and transport connectivity.
+                    </p>
+                    <span class="text-kasavu-gold text-sm font-medium inline-flex items-center">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </a>
+
+                <!-- Community -->
+                <a href="community.html" class="group glass card-hover rounded-2xl p-6 block scroll-animate">
+                    <div class="text-4xl mb-4">🏫</div>
+                    <h3 class="text-xl font-semibold text-white mb-2 group-hover:text-kasavu-gold transition-colors">
+                        Community</h3>
+                    <p class="text-gray-400 text-sm mb-4">Schools, hospitals, religious institutions, and community
+                        centers.</p>
+                    <span class="text-kasavu-gold text-sm font-medium inline-flex items-center">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </a>
+
+                <!-- Tourism -->
+                <a href="tourism.html" class="group glass card-hover rounded-2xl p-6 block scroll-animate">
+                    <div class="text-4xl mb-4">🏡</div>
+                    <h3 class="text-xl font-semibold text-white mb-2 group-hover:text-kasavu-gold transition-colors">
+                        Tourism</h3>
+                    <p class="text-gray-400 text-sm mb-4">Visitor information, homestays, and the unique river-airport
+                        lifestyle.</p>
+                    <span class="text-kasavu-gold text-sm font-medium inline-flex items-center">
+                        Learn more
+                        <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </a>
+
+                <!-- Wikipedia -->
+                <a href="https://en.wikipedia.org/wiki/Neduvannoor" target="_blank" rel="noopener noreferrer"
+                    class="group glass card-hover rounded-2xl p-6 block scroll-animate">
+                    <div class="text-4xl mb-4">📖</div>
+                    <h3 class="text-xl font-semibold text-white mb-2 group-hover:text-kasavu-gold transition-colors">
+                        Wikipedia</h3>
+                    <p class="text-gray-400 text-sm mb-4">Read about Neduvannoor on Wikipedia for additional
+                        information.</p>
+                    <span class="text-kasavu-gold text-sm font-medium inline-flex items-center">
+                        Visit
+                        <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-kerala-green py-12 relative">
+        <div class="kerala-border-horizontal absolute top-0 left-0 right-0"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <!-- About -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <span class="text-3xl">🪔</span>
+                        <span class="font-malayalam font-bold text-kasavu-gold text-xl">നെടുവന്നൂർ</span>
+                    </div>
+                    <p class="text-gray-300 text-sm">
+                        Vibe coded with Antigravity. Data collected using Gemini Deep Research. Information may contain
+                        inaccuracies. For corrections, contact <a href="mailto:dev@yedhu.me"
+                            class="text-kasavu-gold hover:underline">dev@yedhu.me</a>.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-kasavu-gold font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="about.html"
+                                class="text-gray-300 hover:text-kasavu-gold transition-colors">About</a></li>
+                        <li><a href="administration.html"
+                                class="text-gray-300 hover:text-kasavu-gold transition-colors">Administration</a></li>
+                        <li><a href="demographics.html"
+                                class="text-gray-300 hover:text-kasavu-gold transition-colors">Demographics</a></li>
+                        <li><a href="community.html"
+                                class="text-gray-300 hover:text-kasavu-gold transition-colors">Community</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-kasavu-gold font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li class="flex items-center space-x-2">
+                            <span>📍</span>
+                            <span>Chengamanad Grama Panchayat</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <span>📮</span>
+                            <span>PIN: 683571</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <span>🗺️</span>
+                            <span>Aluva Taluk, Ernakulam</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-dark-border pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm text-center md:text-left">
+                        © 2026 Neduvannoor Village. Made with ❤️ in Kerala.
+                    </p>
+                    <p class="font-malayalam text-kasavu-gold text-sm mt-4 md:mt-0">
+                        കേരളത്തിന്റെ ഹൃദയത്തിൽ സ്ഥിതി ചെയ്യുന്ന നമ്മുടെ ഗ്രാമം
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top"
+        class="fixed bottom-6 right-6 w-12 h-12 bg-kasavu-gold text-kerala-green rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-kasavu-gold-light z-50"
+        aria-label="Back to top">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <!-- Kerala Lamp -->
+    <div class="fixed top-24 right-4 md:right-8 w-14 h-14 bg-kasavu-gold rounded-full flex items-center justify-center cursor-pointer lamp-glow z-40"
+        title="Kerala Deepam">
+        🪔
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

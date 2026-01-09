@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Economy of Neduvannoor - Airport economy, hospitality sector, real estate, and economic transformation.">
+    <title>Economy | Neduvannoor</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kerala-green': '#1a3d2e',
+                        'kerala-green-light': '#2d5a3d',
+                        'kasavu-gold': '#d4af37',
+                        'kasavu-gold-light': '#f4d03f',
+                        'temple-red': '#b22222',
+                        'backwater-blue': '#4682b4',
+                        'palm-green': '#228b22',
+                        'dark-bg': '#0f1a14',
+                        'dark-card': '#162520',
+                        'dark-border': '#2d4a3d',
+                    },
+                    fontFamily: {
+                        'malayalam': ['Noto Sans Malayalam', 'sans-serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-dark-bg text-gray-100 font-sans">
+    <div class="kerala-border"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar"
+        class="fixed top-0 left-0 right-0 z-50 bg-dark-bg bg-opacity-80 backdrop-blur-lg border-b border-dark-border transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center space-x-3">
+                    <span class="text-2xl">🪔</span>
+                    <span class="font-malayalam font-bold text-kasavu-gold text-lg">നെടുവന്നൂർ</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">About</a>
+                    <a href="administration.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Administration</a>
+                    <a href="demographics.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Demographics</a>
+                    <a href="economy.html" class="nav-link text-kasavu-gold font-medium">Economy</a>
+                    <a href="infrastructure.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Infrastructure</a>
+                    <a href="community.html"
+                        class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Community</a>
+                    <a href="tourism.html" class="nav-link text-gray-300 hover:text-kasavu-gold font-medium">Tourism</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-dark-card transition-colors"
+                    aria-label="Toggle menu">
+                    <div class="w-6 h-5 flex flex-col justify-between">
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-transform duration-300"></span>
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-opacity duration-300"></span>
+                        <span class="w-full h-0.5 bg-kasavu-gold transition-transform duration-300"></span>
+                    </div>
+                </button>
+            </div>
+            <div id="mobile-menu" class="mobile-menu md:hidden pb-4">
+                <div class="flex flex-col space-y-3 pt-4 border-t border-dark-border">
+                    <a href="index.html" class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">About</a>
+                    <a href="administration.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Administration</a>
+                    <a href="demographics.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Demographics</a>
+                    <a href="economy.html" class="text-kasavu-gold font-medium px-2 py-2">Economy</a>
+                    <a href="infrastructure.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Infrastructure</a>
+                    <a href="community.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Community</a>
+                    <a href="tourism.html"
+                        class="text-gray-300 hover:text-kasavu-gold font-medium px-2 py-2">Tourism</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-24 pb-12 bg-gradient-to-b from-kerala-green to-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="text-sm mb-6">
+                <a href="index.html" class="text-gray-400 hover:text-kasavu-gold">Home</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="text-kasavu-gold">Economy</span>
+            </nav>
+            <h1 class="font-malayalam text-4xl md:text-5xl font-bold text-white mb-4">
+                സാമ്പത്തിക ഘടന
+            </h1>
+            <p class="text-kasavu-gold text-xl mb-4">Economic Landscape</p>
+            <p class="text-gray-300 max-w-3xl">
+                From agrarian roots to an airport-driven service economy - the economic transformation of Neduvannoor.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-16 bg-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Economic Transformation -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">📈</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">The Airport Economy</h2>
+                            <p class="text-gray-400">A Fundamental Economic Shift</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8 mb-8">
+                        <div class="space-y-4">
+                            <div class="timeline-item py-4">
+                                <h4 class="text-white font-semibold mb-2">🌾 Historical Economy</h4>
+                                <p class="text-gray-400 text-sm">Agrarian village reliant on the Periyar River's fertile
+                                    banks for rice and coconut cultivation.</p>
+                            </div>
+                            <div class="timeline-item py-4">
+                                <h4 class="text-white font-semibold mb-2">✈️ CIAL Catalyst</h4>
+                                <p class="text-gray-400 text-sm">The establishment of Cochin International Airport
+                                    transformed the economic landscape over the last two decades.</p>
+                            </div>
+                            <div class="timeline-item py-4 border-l-kasavu-gold">
+                                <h4 class="text-kasavu-gold font-semibold mb-2">💼 Service Economy</h4>
+                                <p class="text-gray-400 text-sm">Today, a service-oriented economy driven by logistics,
+                                    hospitality, and airport-related employment.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                            <h4 class="text-kasavu-gold font-semibold mb-4">Employment Sectors</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-center text-gray-300">
+                                    <span class="w-2 h-2 bg-kasavu-gold rounded-full mr-3"></span>
+                                    Airport ground handling operations
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <span class="w-2 h-2 bg-kasavu-gold rounded-full mr-3"></span>
+                                    Transportation services (Taxi/Uber/Ola)
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <span class="w-2 h-2 bg-kasavu-gold rounded-full mr-3"></span>
+                                    Hospitality and homestay management
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <span class="w-2 h-2 bg-kasavu-gold rounded-full mr-3"></span>
+                                    Retail and commercial services
+                                </li>
+                                <li class="flex items-center text-gray-300">
+                                    <span class="w-2 h-2 bg-kasavu-gold rounded-full mr-3"></span>
+                                    Professional white-collar jobs (commuting to Kochi/Aluva)
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hospitality Sector -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🏨</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Hospitality & Tourism Sector</h2>
+                            <p class="text-gray-400">Transit Hub Economy</p>
+                        </div>
+                    </div>
+
+                    <div class="grid lg:grid-cols-3 gap-6 mb-8">
+                        <div
+                            class="bg-gradient-to-br from-backwater-blue/20 to-dark-card rounded-xl p-6 border border-backwater-blue/30">
+                            <div class="text-4xl mb-4">🛎️</div>
+                            <h4 class="text-white font-semibold mb-3">Transit Hotels</h4>
+                            <p class="text-gray-400 text-sm mb-3">Premium hotels catering to business travelers and
+                                layover guests near the airport.</p>
+                            <div class="text-xs text-gray-500">
+                                • Treebo Airsuite<br>
+                                • Taj Cochin International Airport<br>
+                                • Noah Sky Suites
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-gradient-to-br from-kerala-green/30 to-dark-card rounded-xl p-6 border border-kerala-green-light/30">
+                            <div class="text-4xl mb-4">🏡</div>
+                            <h4 class="text-white font-semibold mb-3">Homestay Market</h4>
+                            <p class="text-gray-400 text-sm mb-3">Private residences converted into homestays, listed on
+                                Airbnb and booking platforms.</p>
+                            <div class="text-xs text-gray-500">
+                                • River House<br>
+                                • Touchdown by Nebz360<br>
+                                • Riverfront Properties
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-gradient-to-br from-kasavu-gold/20 to-dark-card rounded-xl p-6 border border-kasavu-gold/30">
+                            <div class="text-4xl mb-4">💻</div>
+                            <h4 class="text-white font-semibold mb-3">Digital Nomad Hub</h4>
+                            <p class="text-gray-400 text-sm mb-3">Properties targeting remote workers with work-ready
+                                amenities.</p>
+                            <div class="text-xs text-gray-500">
+                                • High-speed Wi-Fi<br>
+                                • Dedicated workstations<br>
+                                • Fully equipped kitchens
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                        <h4 class="text-kasavu-gold font-semibold mb-3">🔄 Economic Spillover</h4>
+                        <p class="text-gray-300 mb-4">
+                            The hospitality sector generates income beyond property owners, supporting a network of
+                            local services:
+                        </p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-3 py-1 bg-dark-bg rounded-full text-sm text-gray-300">Cleaning
+                                Services</span>
+                            <span class="px-3 py-1 bg-dark-bg rounded-full text-sm text-gray-300">Food Delivery
+                                (Swiggy/Zomato)</span>
+                            <span class="px-3 py-1 bg-dark-bg rounded-full text-sm text-gray-300">Local Catering</span>
+                            <span class="px-3 py-1 bg-dark-bg rounded-full text-sm text-gray-300">Transportation</span>
+                            <span class="px-3 py-1 bg-dark-bg rounded-full text-sm text-gray-300">Grocery
+                                Delivery</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Real Estate -->
+            <section class="mb-16 scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🏠</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Real Estate & Land Value</h2>
+                            <p class="text-gray-400">High-Demand Residential Zone</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="space-y-6">
+                            <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                                <h4 class="text-kasavu-gold font-semibold mb-3">📈 Value Drivers</h4>
+                                <ul class="space-y-2 text-gray-300 text-sm">
+                                    <li>• Proximity to international airport</li>
+                                    <li>• Riverfront property premium</li>
+                                    <li>• "Quiet home-away-from-home" appeal</li>
+                                    <li>• "Minutes from terminal" convenience</li>
+                                    <li>• Natural green surroundings</li>
+                                </ul>
+                            </div>
+
+                            <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                                <h4 class="text-kasavu-gold font-semibold mb-3">👨‍👩‍👧‍👦 Target Demographics</h4>
+                                <ul class="space-y-2 text-gray-300 text-sm">
+                                    <li>• Airport employees seeking nearby housing</li>
+                                    <li>• Investors for rental yields</li>
+                                    <li>• Families wanting urban access with village tranquility</li>
+                                    <li>• NRIs investing in homeland property</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-gradient-to-br from-temple-red/20 to-dark-card rounded-xl p-6 border border-temple-red/30">
+                            <h4 class="text-white font-semibold mb-4">⚠️ Development Pressure</h4>
+                            <p class="text-gray-300 mb-4">
+                                The conversion of agricultural land into residential plots is an accelerating trend,
+                                driven by:
+                            </p>
+                            <ul class="space-y-3">
+                                <li class="flex items-start">
+                                    <span class="text-temple-red mr-2 mt-1">→</span>
+                                    <span class="text-gray-300 text-sm">Population projection to reach 43,000 by
+                                        2026</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-temple-red mr-2 mt-1">→</span>
+                                    <span class="text-gray-300 text-sm">Airport expansion and new city projects</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-temple-red mr-2 mt-1">→</span>
+                                    <span class="text-gray-300 text-sm">Urbanization from Kochi metropolitan
+                                        spread</span>
+                                </li>
+                            </ul>
+                            <div class="mt-4 p-3 bg-dark-bg rounded-lg">
+                                <p class="text-xs text-gray-400">This highlights the need for sustainable development
+                                    planning to preserve Neduvannoor's unique character.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Agriculture -->
+            <section class="scroll-animate">
+                <div class="glass rounded-3xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="icon-box mr-4">🌴</div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">Agriculture</h2>
+                            <p class="text-gray-400">Traditional Sector</p>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-300 mb-8">
+                        Despite urbanization, agriculture remains a visible part of Neduvannoor's landscape, connecting
+                        residents to their agrarian heritage.
+                    </p>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                            <div class="flex items-center mb-4">
+                                <span class="text-3xl mr-3">🥥</span>
+                                <h4 class="text-white font-semibold">Homestead Farming</h4>
+                            </div>
+                            <p class="text-gray-400 text-sm">
+                                Coconut cultivation remains prevalent in residential compounds, with "lush greenery" and
+                                "palm trees" characterizing the landscape. Many homes maintain small kitchen gardens.
+                            </p>
+                        </div>
+
+                        <div class="bg-dark-card rounded-xl p-6 border border-dark-border">
+                            <div class="flex items-center mb-4">
+                                <span class="text-3xl mr-3">🌾</span>
+                                <h4 class="text-white font-semibold">Riverine Agriculture</h4>
+                            </div>
+                            <p class="text-gray-400 text-sm">
+                                The banks of the Periyar historically support seasonal crops. While acreage for
+                                commercial farming is reducing due to real estate development, small-scale farming
+                                continues.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 p-4 bg-kerala-green/30 rounded-lg border border-kerala-green-light/30">
+                        <p class="text-gray-300 text-sm">
+                            <span class="text-kasavu-gold font-semibold">🌿 Green Cover Retention:</span> Despite
+                            development pressures, Neduvannoor retains significant green cover in the form of
+                            residential gardens, coconut groves, and remnant agricultural plots - a testament to
+                            Kerala's relationship with nature.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-kerala-green py-12 relative">
+        <div class="kerala-border-horizontal absolute top-0 left-0 right-0"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                    <span class="text-2xl">🪔</span>
+                    <span class="font-malayalam font-bold text-kasavu-gold">നെടുവന്നൂർ</span>
+                </div>
+                <p class="text-gray-400 text-sm">© 2026 Neduvannoor Village</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top"
+        class="fixed bottom-6 right-6 w-12 h-12 bg-kasavu-gold text-kerala-green rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-kasavu-gold-light z-50"
+        aria-label="Back to top">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
